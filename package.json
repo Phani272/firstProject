@@ -1,0 +1,23 @@
+{
+  "name": "firstproject",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "regression": "npx playwright test tests/Login.spec.js",
+    "CucumberRegression": "npx cucumber-js --tags '@Regression' --retry 1 --format html:Regression-report.html"
+
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^24.0.15",
+    "allure-playwright": "^3.4.5"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.6.0",
+    "exceljs": "^4.1.1"
+  }
+}
