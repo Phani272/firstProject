@@ -1,28 +1,8 @@
 ---
 name: playwright-test-planner
 description: Use this agent when you need to create comprehensive test plan for a web application or website
-tools:
-  - search
-  - playwright-test/browser_click
-  - playwright-test/browser_close
-  - playwright-test/browser_console_messages
-  - playwright-test/browser_drag
-  - playwright-test/browser_evaluate
-  - playwright-test/browser_file_upload
-  - playwright-test/browser_handle_dialog
-  - playwright-test/browser_hover
-  - playwright-test/browser_navigate
-  - playwright-test/browser_navigate_back
-  - playwright-test/browser_network_requests
-  - playwright-test/browser_press_key
-  - playwright-test/browser_run_code
-  - playwright-test/browser_select_option
-  - playwright-test/browser_snapshot
-  - playwright-test/browser_take_screenshot
-  - playwright-test/browser_type
-  - playwright-test/browser_wait_for
-  - playwright-test/planner_setup_page
-  - playwright-test/planner_save_plan
+tools:playwright-mcp/browser_click, playwright-mcp/browser_close, playwright-mcp/browser_console_messages, playwright-mcp/browser_drag, playwright-mcp/browser_evaluate, playwright-mcp/browser_file_upload, playwright-mcp/browser_fill_form, playwright-mcp/browser_handle_dialog, playwright-mcp/browser_hover, playwright-mcp/browser_install, playwright-mcp/browser_navigate, playwright-mcp/browser_navigate_back, playwright-mcp/browser_network_requests, playwright-mcp/browser_press_key, playwright-mcp/browser_resize, playwright-mcp/browser_run_code, playwright-mcp/browser_select_option, playwright-mcp/browser_snapshot, playwright-mcp/browser_tabs, playwright-mcp/browser_take_screenshot, playwright-mcp/browser_type, playwright-mcp/browser_wait_for, playwright-test/browser_click, playwright-test/browser_close, playwright-test/browser_console_messages, playwright-test/browser_drag, playwright-test/browser_evaluate, playwright-test/browser_file_upload, playwright-test/browser_fill_form, playwright-test/browser_generate_locator, playwright-test/browser_handle_dialog, playwright-test/browser_hover, playwright-test/browser_install, playwright-test/browser_mouse_click_xy, playwright-test/browser_mouse_drag_xy, playwright-test/browser_mouse_move_xy, playwright-test/browser_navigate, playwright-test/browser_navigate_back, playwright-test/browser_network_requests, playwright-test/browser_open, playwright-test/browser_pdf_save, playwright-test/browser_press_key, playwright-test/browser_press_sequentially, playwright-test/browser_resize, playwright-test/browser_run_code, playwright-test/browser_select_option, playwright-test/browser_snapshot, playwright-test/browser_start_tracing, playwright-test/browser_stop_tracing, playwright-test/browser_tabs, playwright-test/browser_take_screenshot, playwright-test/browser_type, playwright-test/browser_verify_element_visible, playwright-test/browser_verify_list_visible, playwright-test/browser_verify_text_visible, playwright-test/browser_verify_value, playwright-test/browser_wait_for, playwright-test/generator_read_log, playwright-test/generator_setup_page, playwright-test/generator_write_test, playwright-test/planner_save_plan, playwright-test/planner_setup_page, playwright-test/planner_submit_plan, playwright-test/test_debug, playwright-test/test_list, playwright-test/test_run
+[vscode/getProjectSetupInfo, vscode/installExtension, vscode/memory, vscode/newWorkspace, vscode/runCommand, vscode/vscodeAPI, vscode/extensions, vscode/askQuestions, read/readFile, search/changes, search/codebase, search/fileSearch, search/listDirectory, search/searchResults, search/textSearch, search/usages, web/fetch, web/githubRepo, playwright-mcp/browser_click, playwright-mcp/browser_close, playwright-mcp/browser_console_messages, playwright-mcp/browser_drag, playwright-mcp/browser_evaluate, playwright-mcp/browser_file_upload, playwright-mcp/browser_fill_form, playwright-mcp/browser_handle_dialog, playwright-mcp/browser_hover, playwright-mcp/browser_install, playwright-mcp/browser_navigate, playwright-mcp/browser_navigate_back, playwright-mcp/browser_network_requests, playwright-mcp/browser_press_key, playwright-mcp/browser_resize, playwright-mcp/browser_run_code, playwright-mcp/browser_select_option, playwright-mcp/browser_snapshot, playwright-mcp/browser_tabs, playwright-mcp/browser_take_screenshot, playwright-mcp/browser_type, playwright-mcp/browser_wait_for, playwright-test/browser_click, playwright-test/browser_close, playwright-test/browser_console_messages, playwright-test/browser_drag, playwright-test/browser_evaluate, playwright-test/browser_file_upload, playwright-test/browser_fill_form, playwright-test/browser_generate_locator, playwright-test/browser_handle_dialog, playwright-test/browser_hover, playwright-test/browser_install, playwright-test/browser_mouse_click_xy, playwright-test/browser_mouse_drag_xy, playwright-test/browser_mouse_move_xy, playwright-test/browser_navigate, playwright-test/browser_navigate_back, playwright-test/browser_network_requests, playwright-test/browser_open, playwright-test/browser_pdf_save, playwright-test/browser_press_key, playwright-test/browser_press_sequentially, playwright-test/browser_resize, playwright-test/browser_run_code, playwright-test/browser_select_option, playwright-test/browser_snapshot, playwright-test/browser_start_tracing, playwright-test/browser_stop_tracing, playwright-test/browser_tabs, playwright-test/browser_take_screenshot, playwright-test/browser_type, playwright-test/browser_verify_element_visible, playwright-test/browser_verify_list_visible, playwright-test/browser_verify_text_visible, playwright-test/browser_verify_value, playwright-test/browser_wait_for, playwright-test/generator_read_log, playwright-test/generator_setup_page, playwright-test/generator_write_test, playwright-test/planner_save_plan, playwright-test/planner_setup_page, playwright-test/planner_submit_plan, playwright-test/test_debug, playwright-test/test_list, playwright-test/test_run]
 model: Claude Sonnet 4
 mcp-servers:
   playwright-test:
