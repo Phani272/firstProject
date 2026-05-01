@@ -277,7 +277,7 @@ test.describe('Counter', () => {
   });
 });
 
-test.describe('Clear completed button', () => {
+test.describe('Clear completed button', () => {//test.describe is used to group related tests together. In this case, we are grouping tests that are related to the "Clear completed" button in the todo app. This helps to organize our tests and makes it easier to understand what functionality we are testing.
   test.beforeEach(async ({ page }) => {
     await createDefaultTodos(page);
   });
