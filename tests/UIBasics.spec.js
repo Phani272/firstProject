@@ -26,12 +26,12 @@ test('Browser Context First PlayWright Test', async({browser})=>  ////test with 
 //Enterimg correct creds 
 
        // await Username.fill(''); //clear the already entered test if we give empty space inside fill 
-        await Username.fill('rahulsettyacademy');
-        await Password.fill('learning');
+        await Username.fill('rahulshettyacademy');
+        await Password.fill('Learning@830$3mK2');
         await Signin.click();
 //Printing the multiple webelements with locators.
         console.log(await page.locator("h4.card-title>a").nth(0).textContent());//if we found more elements we can get the elements by nth selector -nth selector is acts as a array so it will starts with [0,1,2,3...]
-        console.log(await page.locator("h4.card-title>a").second().textContent());//or we can use first, second , third... like words to get the elements.
+        console.log(await page.locator("h4.card-title>a").nth(3).textContent());//or we can use first, second , third... like words to get the elements.
 
 });
 
