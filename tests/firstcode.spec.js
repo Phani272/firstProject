@@ -32,7 +32,7 @@ const { test, expect } = require('@playwright/test');
 // ///await page.click('button[data-qa="signup-button"]');
 // ///console.log(await page.title());
 // ///await expect(page).toHaveText('Title');
-// //await page.pause()
+// //await page.pause();
 // //await expect(TextSelector).toHaveText('Enter Account Information');
 // //await expect(TextSelector).toHaveCount(1);
 // ///await page.click('button[data-qa="create-account"]');
